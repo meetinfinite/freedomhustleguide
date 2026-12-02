@@ -83,11 +83,14 @@ export default async function HomePage() {
             <p className="text-xs uppercase tracking-[0.18em] text-sand-50 font-semibold mb-4 [text-shadow:0_1px_12px_rgba(15,14,10,0.85)]">
               Lived In. Researched. Experienced
             </p>
-            <h1 className="font-display text-5xl sm:text-7xl leading-[1.02] tracking-tight text-sand-50 [text-shadow:0_2px_28px_rgba(15,14,10,0.85),0_1px_4px_rgba(15,14,10,0.55)]">
-              Travel guides for{" "}
+            {/* Two fixed lines whose size follows the screen width on phones,
+                so "for" never drops onto a line of its own (Valeria,
+                2026-12-02) */}
+            <h1 className="font-display text-[clamp(2.25rem,calc((100vw_-_3rem)/7.8),3rem)] sm:text-7xl leading-[1.02] tracking-tight text-sand-50 [text-shadow:0_2px_28px_rgba(15,14,10,0.85),0_1px_4px_rgba(15,14,10,0.55)]">
+              <span className="block whitespace-nowrap">Travel guides for</span>
               {/* Same terracotta hue as electric-300, more saturated so it
                   holds its own over the hero video */}
-              <span className="block text-[#EC8751]">
+              <span className="block whitespace-nowrap text-[#EC8751]">
                 your trip to Asia
               </span>
             </h1>
